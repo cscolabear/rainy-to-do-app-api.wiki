@@ -10,7 +10,7 @@
   - https://github.com/nuwave/lighthouse
 
 - client 端個人選用 https://github.com/f/graphql.js/
-  - 用什麼方式都可以，建議用 post 把 graphql request string 送出
+  - 用什麼方式都可以，`建議用 post 把 graphql request string 送出`
   - 目前 get, post 都是啟用狀態; config/graphql.php - schemas.method = ['get', 'post']
 
 ---

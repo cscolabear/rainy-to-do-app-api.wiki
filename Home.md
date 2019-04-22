@@ -48,7 +48,8 @@ query {
 }
 ```
 
-```http get
+or http get request
+```http
 /graphql?query=query {products(limit:2 order:{field:"price" order:DESC}){data{id title price source{name} category{name}}total from to}}
 ```
 
@@ -112,7 +113,8 @@ mutation {
 }
 ```
 
-```http get
+or http get request
+```http
 /graphql?query=mutation{insertProducts(data:[{source:"niceday" prefix_url:"//play.niceday.tw" category:"愛上戶外" title:"title 123" description:"desc 123" link:"cola.io/1234" img: "//cola.io/abc.jpg" price:"$ 1,234 起"}]){affected_rows}}
 ```
 

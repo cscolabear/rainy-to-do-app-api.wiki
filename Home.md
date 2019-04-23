@@ -1,3 +1,13 @@
+# index
+- [PHP Requirement](#requirement)
+- [GraphQL Request Example](#graphql-request-example)
+  - [fetch data](#fetch-data)
+  - [batch insert](#batch-insert)
+
+---
+
+### Requirement
+
 配合 https://github.com/pamcy/Rainy-To-Do-App 建立的 API
 
 使用 graphql - http://graphql.org/
@@ -16,9 +26,9 @@
 ---
 
 
-- graphql request exampole
+### graphql request example
 
-// fetch
+ - #### fetch data
 ```graphql
 query {
   products(
@@ -91,7 +101,7 @@ response
 ```
 
 
-// insert
+ - #### batch insert
 ```graphql
 mutation {
   insertProducts(
@@ -120,5 +130,11 @@ or http get request
 
 response
 ```json
-{"data":{"insertProducts":{"affected_rows":1}}}
+{
+  "data": {
+    "insertProducts": {
+      "affected_rows": 1
+    }
+  }
+}
 ```

@@ -32,9 +32,9 @@
 ```graphql
 query {
   products(
-    limit: 2
+    count: 2
     # page: 2
-    order: {
+    orderBy: {
       field: "price"
       order: DESC
     }
@@ -52,15 +52,15 @@ query {
       }
     }
     total
-    from
-    to
+    per_page
+    last_page
   }
 }
 ```
 
 or http get request
 ```http
-/graphql?query=query {products(limit:2 order:{field:"price" order:DESC}){data{id title price source{name} category{name}}total from to}}
+/graphql?query=query {products(count:2 orderBy:{field:"price" order:DESC}){data{id title price source{name} category{name}}total per_page last_page}}
 ```
 
 response
@@ -70,31 +70,41 @@ response
     "products": {
       "data": [
         {
-          "id": 5,
-          "title": "創客精神 - 北歐瘋手作燈工作坊",
-          "price": 1800,
-          "source": {
-            "name": "niceday"
-          },
-          "category": {
-            "name": "藝文手作"
-          }
-        },
-        {
-          "id": 1,
-          "title": "【新北坪林】乘著 SUP 去旅行，北勢溪遊河趣！",
-          "price": 1200,
+          "id": 2,
+          "source_id": 1,
+          "title": "親子生態觀察 - 基隆八斗子潮境公園",
+          "description": "做為海島子民，我們應該從小多了解台灣美麗的海岸線地型，才會知道豐富生態有多麼的珍貴。趁著兒童連假，帶著孩子來到基隆八斗子潮境公園，探訪這裡都住了哪些可愛的居民？面臨艱困的生存環境，他們又有哪些厲害的本領呢？",
+          "price": 600,
+          "link": "/product/3196",
+          "img": "//d1f5je0f1yvok5.cloudfront.net/photo/n/g/f/ngfJsvXYDNfBjmByMVLULQ_o.jpg",
+          "created_at": "2019-04-30 03:14:15",
           "source": {
             "name": "niceday"
           },
           "category": {
             "name": "愛上戶外"
           }
+        },
+        {
+          "id": 4,
+          "source_id": 1,
+          "title": ": 多肉木器小品 : 禪風與森林綠意的結合",
+          "description": "與其他植物相較，厚實的多肉植物多了種樸拙穩重，透過溫潤的木器及生氣蓬勃的多肉植物，組合出溫暖人心的多肉小品。適合擺在窗邊，跟著多肉追逐陽光、感受微風，為生活點綴森林的氣息，送禮自用兩相宜！",
+          "price": 500,
+          "link": "/product/3729",
+          "img": "//d1f5je0f1yvok5.cloudfront.net/photo/G/d/K/GdKxV_6,AERcQs1883_HTQ_o.jpg",
+          "created_at": "2019-04-30 03:14:15",
+          "source": {
+            "name": "niceday"
+          },
+          "category": {
+            "name": "藝文手作"
+          }
         }
       ],
       "total": 5,
-      "from": 1,
-      "to": 2
+      "per_page": 3,
+      "last_page": 2
     }
   }
 }

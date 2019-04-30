@@ -10,13 +10,12 @@
 
 配合 https://github.com/pamcy/Rainy-To-Do-App 建立的 API
 
-使用 graphql - http://graphql.org/
+(API 介面使用 graphql - http://graphql.org/)
 
 兩個 branch 分別使用兩個不一樣的 Graphql 套件
-- (主要以這個為主)https://github.com/cscolabear/rainy-to-do-app-api/tree/rebing/graphql-laravel
-  - https://github.com/rebing/graphql-laravel
+- 目前套件為 https://github.com/rebing/graphql-laravel
 
-- https://github.com/cscolabear/rainy-to-do-app-api/tree/nuwave/lighthouse
+- branch: https://github.com/cscolabear/rainy-to-do-app-api/tree/nuwave/lighthouse
   - https://github.com/nuwave/lighthouse
 
 - client 端個人選用 https://github.com/f/graphql.js/
